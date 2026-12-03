@@ -42,6 +42,4 @@ node module-04/object-methods.js
 - [Масиви об’єктів](module-04/array-of-objects.js) — 3
 - [Методи об’єктів](module-04/object-methods.js) — 1
 
-Усього 70 задач. У трьох вихідних файлах є матеріал модулів 1–4.
-
 Журнал із переліком об’єднань і виправлень доступний у [CHANGELOG.md](CHANGELOG.md).
