@@ -47,5 +47,9 @@ node module-04/object-methods.js
 - [Масиви об’єктів](module-04/array-of-objects.js) — 3
 - [Методи об’єктів](module-04/object-methods.js) — 1
 
+<<<<<<< HEAD
 Журнал із переліком об’єднань і виправлень доступний у
 [CHANGELOG.md](CHANGELOG.md).
+=======
+Журнал із переліком об’єднань і виправлень доступний у [CHANGELOG.md](CHANGELOG.md).
+>>>>>>> 4217aaef687d6dc6b6340f278a3714f32d5b8721
