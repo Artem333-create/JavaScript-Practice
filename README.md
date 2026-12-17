@@ -1,19 +1,25 @@
-JavaScript Practice
+# JavaScript Practice
 
-Практичні задачі з JavaScript з умовами, рішеннями та перевірками.
+My personal collection of JavaScript exercises, solutions and tests.
 
-Модулі
+## Technologies
 
-Модуль 01 — Основи JavaScript
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-Модуль 02 — Розгалуження та цикли
+## Practice Modules
 
-Модуль 03 — Масиви та функції
+| Module | Topic | Exercises |
+|---|---|---|
+| 01 | JavaScript Basics | [View tasks](./module-01) |
+| 02 | Branching & Loops | [View tasks](./module-02) |
+| 03 | Arrays & Functions | [View tasks](./module-03) |
+| 04 | Objects | [View tasks](./module-04) |
+| 05 | Array Methods | [View tasks](./module-05) |
+| 06 | Additional Practice | [View tasks](./module-06) |
+| 07 | DOM & Events | [View tasks](./module-07) |
 
-Модуль 04 — Об'єкти
+---
 
-Модуль 05 — Перебираючі методи масивів
-
-Модуль 06 — ООП та класи
-
-Модуль 07 — DOM та події
+Created by [Artem Volianiuk](https://github.com/Artem333-create)
