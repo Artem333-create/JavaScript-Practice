@@ -1,3 +1,421 @@
+// ==================================================
+//                 Модуль 7. DOM
+// ==================================================
+// Завдання         Зміна тексту елемента
+
+// HTML:
+// <h1 id="title">Welcome</h1>
+
+// Умова:
+// - Знайди елемент за id title.
+// - Зміни його текст на JavaScript Developer.
+// - Виведи новий текст у консоль.
+
+// Рішення:
+
+// const title = document.querySelector('#title');
+
+// title.textContent = 'JavaScript Developer';
+
+// // Перевірка:
+
+// console.log(title.textContent); // JavaScript Developer
+
+// ==================================================
+// Завдання.       Пошук елемента за класом
+// ==================================================
+
+// Умова:
+// Знайди елемент із класом message.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<p class="message">Hello World</p>'
+//   );
+
+//   // Рішення:
+//   const message = document.querySelector('.message');
+
+//   // Перевірка:
+//   console.log(message);
+// }
+
+// ==================================================
+// Завдання.       Пошук елемента за id
+// ==================================================
+
+// Умова:
+// Знайди елемент із id title.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<h1 id="title">Welcome</h1>'
+//   );
+
+//   // Рішення:
+//   const title = document.querySelector('#title');
+
+//   // Перевірка:
+//   console.log(title);
+// }
+
+// ==================================================
+// Завдання.       Отримання тексту елемента
+// ==================================================
+
+// Умова:
+// Знайди елемент із класом description.
+// Виведи його текст у консоль.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<p class="description">Learning JavaScript</p>'
+//   );
+
+//   // Рішення:
+//   const description = document.querySelector('.description');
+
+//   // Перевірка:
+//   console.log(description.textContent); // Learning JavaScript
+// }
+
+// ==================================================
+// Завдання.       Отримання тексту елемента за id
+// ==================================================
+
+// Умова:
+// Знайди елемент із id greeting.
+// Виведи його текст у консоль.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<h2 id="greeting">Hello, Artem!</h2>'
+//   );
+
+//   // Рішення:
+//   const greeting = document.querySelector('#greeting');
+
+//   // Перевірка:
+//   console.log(greeting.textContent); // Hello, Artem!
+// }
+
+// ==================================================
+// Завдання.       Зміна тексту елемента
+// ==================================================
+
+// Умова:
+// Знайди елемент із класом message-change.
+// Зміни його текст на I love JavaScript.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<p class="message-change">Hello</p>'
+//   );
+
+//   // Рішення:
+//   const message = document.querySelector('.message-change');
+
+//   message.textContent = 'I love JavaScript';
+
+//   // Перевірка:
+//   console.log(message.textContent); // I love JavaScript
+// }
+
+// ==================================================
+// Завдання.       Зміна тексту заголовка
+// ==================================================
+
+// Умова:
+// Знайди елемент із id title-change.
+// Зміни його текст на JavaScript Developer.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<h1 id="title-change">Welcome</h1>'
+//   );
+
+//   // Рішення:
+//   const title = document.querySelector('#title-change');
+
+//   title.textContent = 'JavaScript Developer';
+
+//   // Перевірка:
+//   console.log(title.textContent); // JavaScript Developer
+// }
+
+// ==================================================
+// Завдання.       Підрахунок елементів за класом
+// ==================================================
+
+// Умова:
+// Знайди всі li всередині .fruits.
+// Виведи їх кількість.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `
+//     <ul class="fruits">
+//       <li>Apple</li>
+//       <li>Banana</li>
+//       <li>Orange</li>
+//     </ul>
+//     `
+//   );
+
+//   // Рішення:
+//   const fruits = document.querySelectorAll('.fruits li');
+
+//   // Перевірка:
+//   console.log(fruits.length); // 3
+// }
+
+// ==================================================
+// Завдання.       Підрахунок елементів за id
+// ==================================================
+
+// Умова:
+// Знайди всі li всередині #students.
+// Виведи їх кількість.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `
+//     <ul id="students">
+//       <li>Artem</li>
+//       <li>Max</li>
+//       <li>Anna</li>
+//       <li>Denis</li>
+//     </ul>
+//     `
+//   );
+
+//   // Рішення:
+//   const students = document.querySelectorAll('#students li');
+
+//   // Перевірка:
+//   console.log(students.length); // 4
+// }
+
+// ==================================================
+// Завдання.       Пошук вкладених елементів
+// ==================================================
+
+// Умова:
+// Знайди всі li тільки всередині .products.
+// Виведи їх кількість.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `
+//     <ul class="products">
+//       <li>Phone</li>
+//       <li>Laptop</li>
+//       <li>Tablet</li>
+//     </ul>
+
+//     <ul class="other-colors">
+//       <li>Red</li>
+//       <li>Blue</li>
+//     </ul>
+//     `
+//   );
+
+//   // Рішення:
+//   const products = document.querySelectorAll('.products li');
+
+//   // Перевірка:
+//   console.log(products.length); // 3
+// }
+
+// ==================================================
+// Завдання.       Перебір DOM-елементів
+// ==================================================
+
+// Умова:
+// Знайди всі елементи з класом animal.
+// Через forEach() виведи текст кожного елемента.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `
+//     <ul>
+//       <li class="animal">Cat</li>
+//       <li class="animal">Dog</li>
+//       <li class="animal">Lion</li>
+//     </ul>
+//     `
+//   );
+
+//   // Рішення:
+//   const animals = document.querySelectorAll('.animal');
+
+//   // Перевірка:
+//   animals.forEach(animal => {
+//     console.log(animal.textContent);
+//   });
+// }
+
+// Результат:
+// Cat
+// Dog
+// Lion
+
+// ==================================================
+// Завдання.       Перебір вкладених елементів
+// ==================================================
+
+// Умова:
+// Знайди всі li всередині #cities.
+// Через forEach() виведи текст кожного міста.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `
+//     <ul id="cities">
+//       <li>Lutsk</li>
+//       <li>Kyiv</li>
+//       <li>Lviv</li>
+//     </ul>
+//     `
+//   );
+
+//   // Рішення:
+//   const cities = document.querySelectorAll('#cities li');
+
+//   // Перевірка:
+//   cities.forEach(city => {
+//     console.log(city.textContent);
+//   });
+// }
+
+// Результат:
+// Lutsk
+// Kyiv
+// Lviv
+
+// ==================================================
+// Завдання.       Закріплення forEach()
+// ==================================================
+
+// Умова:
+// Знайди всі li всередині .colors.
+// Виведи текст кожного елемента.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `
+//     <ul class="colors">
+//       <li>Red</li>
+//       <li>Green</li>
+//       <li>Blue</li>
+//     </ul>
+//     `
+//   );
+
+//   // Рішення:
+//   const colors = document.querySelectorAll('.colors li');
+
+//   // Перевірка:
+//   colors.forEach(color => {
+//     console.log(color.textContent);
+//   });
+// }
+
+// Результат:
+// Red
+// Green
+// Blue
+
+// ==================================================
+// Завдання.       Створення HTML-елемента
+// ==================================================
+
+// HTML, який потрібно створити:
+// <p>Learning JavaScript</p>
+
+// Умова:
+// Створи елемент p.
+// Додай текст Learning JavaScript.
+
+// {
+//   // Рішення:
+//   const paragraph = document.createElement('p');
+
+//   paragraph.textContent = 'Learning JavaScript';
+
+//   // Перевірка:
+//   console.log(paragraph);
+// }
+
+// ==================================================
+// Завдання.       Створення кнопки
+// ==================================================
+
+// HTML, який потрібно створити:
+// <button>Click me</button>
+
+// Умова:
+// Створи елемент button.
+// Додай текст Click me.
+
+// {
+//   // Рішення:
+//   const button = document.createElement('button');
+
+//   button.textContent = 'Click me';
+
+//   // Перевірка:
+//   console.log(button);
+// }
+
+// ==================================================
+// Завдання.       Додавання елемента на сторінку
+// ==================================================
+
+// HTML, який потрібно створити:
+// <p>I love JavaScript</p>
+
+// Умова:
+// Створи елемент p.
+// Додай текст I love JavaScript.
+// Встав створений елемент у body через append().
+
+// {
+//   // Рішення:
+//   const paragraph = document.createElement('p');
+
+//   paragraph.textContent = 'I love JavaScript';
+
+//   document.body.append(paragraph);
+// }
+
+// ==================================================
+
+// ==================================================
 /* Task-1 */
 
 // 1 - отримай body елемент і виведи його в консоль;
