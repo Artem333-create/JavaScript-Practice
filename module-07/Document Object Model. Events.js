@@ -621,9 +621,155 @@
 //   console.log(button.className); // button
 // }
 
-// ===============================================================
+// ====================================================
+// Завдання.        Перемикання CSS-класу
+// ====================================================
 
-// ================================================================
+// Умова:
+// - Знайди елемент із класом menu.
+// - Перемкни клас active.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<div class="menu">Navigation</div>'
+//   );
+
+//   // Рішення:
+//   const menu = document.querySelector('.menu');
+
+//   menu.classList.toggle('active');
+
+//   // Перевірка:
+//   console.log(menu.className); // menu active
+// }
+
+// toggle() — якщо класу немає, додає його.
+// Якщо клас уже є, видаляє його.
+
+// ====================================================
+// Завдання.       Перевірка наявності CSS-класу
+// ====================================================
+
+// Умова:
+// - Знайди елемент із класом button.
+// - Перевір наявність класу active.
+// - Виведи результат у консоль.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<button class="button active">Start</button>'
+//   );
+
+//   // Рішення:
+//   const button = document.querySelector('.button');
+
+//   console.log(button.classList.contains('active')); // true
+// }
+
+// contains() — повертає true, якщо клас є.
+// Якщо класу немає, повертає false.
+
+// =========================================================
+// Завдання.       Перевірка стану меню через if...else
+// =========================================================
+
+// Умова:
+// - Знайди елемент із класом menu.
+// - Якщо елемент має клас active, виведи Menu is open.
+// - Інакше виведи Menu is closed.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<div class="menu active">Navigation</div>'
+//   );
+
+//   // Рішення:
+//   const menu = document.querySelector('.menu');
+
+//   if (menu.classList.contains('active')) {
+//     console.log('Menu is open');
+//   } else {
+//     console.log('Menu is closed');
+//   }
+// }
+
+// Результат: Menu is open
+
+// contains() повертає true або false.
+// if — якщо умова правильна.
+// else — якщо умова неправильна.
+// У else не потрібно писати додаткову умову.
+
+// ======================================================
+// Завдання.       Перевірка стану модального вікна
+// ======================================================
+
+// Умова:
+// - Знайди елемент із класом modal.
+// - Якщо елемент має клас is-open, виведи Modal is open.
+// - Інакше виведи Modal is closed.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<div class="modal is-open">Modal window</div>'
+//   );
+
+//   // Рішення:
+//   const modal = document.querySelector('.modal');
+
+//   if (modal.classList.contains('is-open')) {
+//     console.log('Modal is open');
+//   } else {
+//     console.log('Modal is closed');
+//   }
+// }
+
+// Результат: Modal is open
+
+// ==================================================
+// Завдання.       Перемикання класу через if...else
+// ==================================================
+
+// Умова:
+// - Знайди елемент із класом menu.
+// - Якщо елемент має клас active, видали його.
+// - Інакше додай клас active.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<div class="menu">Navigation</div>'
+//   );
+
+//   // Рішення:
+//   const menu = document.querySelector('.menu');
+
+//   if (menu.classList.contains('active')) {
+//     menu.classList.remove('active');
+//   } else {
+//     menu.classList.add('active');
+//   }
+
+//   // Перевірка:
+//   console.log(menu.className); // menu active
+// }
+
+// Ця логіка аналогічна методу classList.toggle().
+// Якщо клас є — видаляємо.
+// Якщо класу немає — додаємо.
+
+// =============================================================
+
+// =============================================================
 /* Task-1 */
 
 // 1 - отримай body елемент і виведи його в консоль;
