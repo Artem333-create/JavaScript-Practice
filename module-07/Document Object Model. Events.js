@@ -767,6 +767,272 @@
 // Якщо клас є — видаляємо.
 // Якщо класу немає — додаємо.
 
+// ##################################################################
+// ТЕМА. Обробка подій — addEventListener(), click
+// ##################################################################
+
+// ==================================================
+// Завдання.       Обробка натискання кнопки
+// ==================================================
+
+// Умова:
+// - Знайди кнопку за id start.
+// - Додай слухач події click.
+// - При натисканні виведи Button clicked.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<button id="start">Start</button>'
+//   );
+
+//   // Рішення:
+//   const button = document.querySelector('#start');
+
+//   button.addEventListener('click', () => {
+//     console.log('Button clicked');
+//   });
+// }
+
+// ==================================================
+// Завдання.       Виведення привітання при натисканні
+// ==================================================
+
+// Умова:
+// - Знайди кнопку із класом login.
+// - При натисканні виведи Welcome Artem!.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<button class="login">Log in</button>'
+//   );
+
+//   // Рішення:
+//   const login = document.querySelector('.login');
+
+//   login.addEventListener('click', () => {
+//     console.log('Welcome Artem!');
+//   });
+// }
+
+// ==================================================
+// Завдання.       Зміна тексту після натискання
+// ==================================================
+
+// Умова:
+// - Знайди кнопку та абзац.
+// - Додай до кнопки слухач події click.
+// - При натисканні зміни текст абзацу.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `<button class="button">Click me</button>
+//      <p class="message">Hello</p>`
+//   );
+
+//   // Рішення:
+//   const button = document.querySelector('.button');
+//   const message = document.querySelector('.message');
+
+//   button.addEventListener('click', () => {
+//     message.textContent = 'I love JavaScript';
+//   });
+// }
+
+// ======================================================
+//                        ПІДКАЗКИ
+// ======================================================
+
+// addEventListener() — додає слухач події.
+// click — натискання.
+// () => {} — функція, яка виконується після події.
+
+// console.log() — виводить інформацію в консоль.
+// textContent — отримує або змінює текст елемента.
+
+// Знайшли → Додали слухач → Виконали дію.
+
+// ======================================================
+// Завдання.       Додавання класу після натискання
+// ======================================================
+
+// Умова:
+// - Знайди кнопку та меню.
+// - Додай до кнопки слухач події click.
+// - При натисканні додай меню клас active.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `<button class="open-btn">Open menu</button>
+//      <div class="menu">Navigation</div>`
+//   );
+
+//   // Рішення:
+//   const button = document.querySelector('.open-btn');
+//   const menu = document.querySelector('.menu');
+
+//   button.addEventListener('click', () => {
+//     menu.classList.add('active');
+//   });
+// }
+
+// ==================================================
+// Завдання.       Перемикання класу після натискання
+// ==================================================
+
+// Умова:
+// - Знайди кнопку та модальне вікно.
+// - При кожному натисканні перемикай клас is-open.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `<button class="toggle-btn">Open / Close</button>
+//      <div class="modal">Modal window</div>`
+//   );
+
+//   // Рішення:
+//   const button = document.querySelector('.toggle-btn');
+//   const modal = document.querySelector('.modal');
+
+//   button.addEventListener('click', () => {
+//     modal.classList.toggle('is-open');
+//   });
+// }
+
+// button — елемент, на який натискаємо.
+// modal — елемент, який змінюємо.
+
+// ==========================================================
+// Завдання.       Видалення елемента після натискання
+// ==========================================================
+
+// Умова:
+// - Знайди кнопку та абзац.
+// - При натисканні повністю видали абзац зі сторінки.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `<button class="delete-btn">Delete</button>
+//      <p class="message">Hello JavaScript</p>`
+//   );
+
+//   // Рішення:
+//   const button = document.querySelector('.delete-btn');
+//   const message = document.querySelector('.message');
+
+//   button.addEventListener('click', () => {
+//     message.remove();
+//   });
+// }
+
+// remove() — видаляє весь HTML-елемент.
+// classList.remove() — видаляє лише CSS-клас.
+
+// ##################################################################
+// ТЕМА. Лічильники — click, let, арифметичні операції
+// ##################################################################
+
+// ==================================================
+// Завдання.       Лічильник натискань у консолі
+// ==================================================
+
+// Умова:
+// - Знайди кнопку.
+// - Створи змінну count зі значенням 0.
+// - При кожному натисканні збільшуй число на одиницю.
+// - Виводь поточне значення у консоль.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     '<button class="counter-btn">Click me</button>'
+//   );
+
+//   // Рішення:
+//   const button = document.querySelector('.counter-btn');
+
+//   let count = 0;
+
+//   button.addEventListener('click', () => {
+//     count += 1;
+//     console.log(count);
+//   });
+// }
+
+// Результат після натискань:
+// 1
+// 2
+// 3
+// 4
+
+// let — використовуємо, коли значення змінюється.
+// += 1 — збільшуємо число на одиницю.
+// -= 1 — зменшуємо число на одиницю.
+
+// Поза функцією — створюємо лічильник.
+// Усередині функції — змінюємо його значення.
+
+// Цикл for не потрібен, оскільки кожне натискання
+// повторно запускає функцію.
+
+// ==================================================
+// Завдання.       Лічильник на сторінці
+// ==================================================
+
+// Умова:
+// - Знайди кнопку та абзац.
+// - Створи змінну count зі значенням 10.
+// - При кожному натисканні зменшуй число на одиницю.
+// - Відображай поточне число в абзаці.
+
+// {
+//   // HTML:
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `<button class="minus-btn">-1</button>
+//      <p class="result">10</p>`
+//   );
+
+//   // Рішення:
+//   const button = document.querySelector('.minus-btn');
+//   const result = document.querySelector('.result');
+
+//   let count = 10;
+
+//   button.addEventListener('click', () => {
+//     count -= 1;
+//     result.textContent = count;
+//   });
+// }
+
+// Результат після натискань:
+// 9
+// 8
+// 7
+
+// button — HTML-кнопка.
+// result — HTML-абзац.
+// count — змінна, яка зберігає число.
+
+// textContent — властивість, а не метод.
+// result.textContent = count — правильно.
+// result.textContent(count) — неправильно.
+
+// 'count' — звичайний текст.
+// count — значення змінної.
+
 // =============================================================
 
 // =============================================================
