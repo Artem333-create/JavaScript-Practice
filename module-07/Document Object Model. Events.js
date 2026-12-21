@@ -1033,6 +1033,88 @@
 // 'count' — звичайний текст.
 // count — значення змінної.
 
+// ==================================================
+// Завдання. Підрахунок введених символів
+// ==================================================
+
+// Умова:
+// - Знайди поле введення та абзац.
+// - Додай слухача події input.
+// - При введенні тексту відображай кількість символів.
+
+// {
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `
+//     <input type="text" class="text-input">
+//     <p class="counter">0</p>
+//     `
+//   );
+
+//   const input = document.querySelector('.text-input');
+//   const counter = document.querySelector('.counter');
+
+//   input.addEventListener('input', () => {
+//     counter.textContent = input.value.length;
+//   });
+// }
+
+// ====================================================
+// Завдання.       Очищення поля введення
+// ====================================================
+
+// Умова:
+// - Знайди поле введення та кнопку.
+// - Додай слухача події click на кнопку.
+// - При натисканні очисти поле введення.
+
+// {
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `
+//     <input type="text" class="email-input">
+//     <button class="clear-btn">Clear</button>
+//     `
+//   );
+
+//   const input = document.querySelector('.email-input');
+//   const button = document.querySelector('.clear-btn');
+
+//   button.addEventListener('click', () => {
+//     input.value = '';
+//   });
+// }
+
+// =======================================================
+// Завдання.      Виведення тексту та очищення поля
+// =======================================================
+
+// Умова:
+// - Знайди поле введення, кнопку та абзац.
+// - Додай слухача події click на кнопку.
+// - Виведи введений текст в абзац.
+// - Очисти поле введення.
+
+// {
+//   document.body.insertAdjacentHTML(
+//     'beforeend',
+//     `
+//     <input type="text" class="name-input">
+//     <button class="show-btn">Show</button>
+//     <p class="result"></p>
+//     `
+//   );
+
+//   const input = document.querySelector('.name-input');
+//   const button = document.querySelector('.show-btn');
+//   const result = document.querySelector('.result');
+
+//   button.addEventListener('click', () => {
+//     result.textContent = input.value;
+//     input.value = '';
+//   });
+// }
+
 // =============================================================
 
 // =============================================================
